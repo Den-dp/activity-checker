@@ -24,6 +24,12 @@ module.exports = {
 
   devtool: 'source-map',
 
+  // Keep the published entry point readable so consumers can debug it directly.
+  // Source maps remain enabled for stack traces and browser tooling.
+  optimization: {
+    minimize: false
+  },
+
   plugins: [
     new CleanWebpackPlugin()
   ]
